@@ -11,7 +11,7 @@ export default defineConfig({
     port: 5173,
     strictPort: true, // fail loudly if 5173 is taken — never silently switch ports (CORS would break)
     proxy: {
-      '/api': { target: 'http://localhost:5001', changeOrigin: true },
+      '/api': { target: 'https://testy-checker.onrender.com', changeOrigin: true },
     },
   },
 });
