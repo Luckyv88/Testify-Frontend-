@@ -1,0 +1,14 @@
+node_modules/
+.env
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
+tester.md
+style.md
+Promt.txt
+Promt - Copy.txt
+plan.md
+.env.example
+

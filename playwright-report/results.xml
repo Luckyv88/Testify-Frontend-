@@ -1,0 +1,912 @@
+<testsuites id="" name="" tests="42" failures="39" skipped="0" errors="0" time="353.68590400000005">
+<testsuite name="auth.spec.ts" timestamp="2026-03-12T12:43:57.396Z" hostname="chromium" tests="14" failures="11" skipped="0" time="195.102" errors="0">
+<testcase name="Authentication flows › Registration › new user can complete two-step registration and reach dashboard" classname="auth.spec.ts" time="16.771">
+<failure message="auth.spec.ts:17:5 new user can complete two-step registration and reach dashboard" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:17:5 › Authentication flows › Registration › new user can complete two-step registration and reach dashboard 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Full Name')
+
+
+      25 |       await expect(page.getByRole('heading', { name: 'Create your account' })).toBeVisible();
+      26 |
+    > 27 |       await page.getByLabel('Full Name').fill('E2E User');
+         |                                          ^
+      28 |       await page.getByLabel('Email').fill(unique);
+      29 |       await page.getByLabel('Password').fill('Test@1234');
+      30 |
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:27:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--04df2-tration-and-reach-dashboard-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--04df2-tration-and-reach-dashboard-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--04df2-tration-and-reach-dashboard-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--04df2-tration-and-reach-dashboard-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--04df2-tration-and-reach-dashboard-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--04df2-tration-and-reach-dashboard-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Registration › step-1 validation blocks empty submission" classname="auth.spec.ts" time="0.757">
+</testcase>
+<testcase name="Authentication flows › Registration › step-1 validation blocks short password" classname="auth.spec.ts" time="16.472">
+<failure message="auth.spec.ts:64:5 step-1 validation blocks short password" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:64:5 › Authentication flows › Registration › step-1 validation blocks short password 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Full Name')
+
+
+      65 |       await page.goto('/register');
+      66 |
+    > 67 |       await page.getByLabel('Full Name').fill('Test User');
+         |                                          ^
+      68 |       await page.getByLabel('Email').fill('test@example.com');
+      69 |       await page.getByLabel('Password').fill('short');
+      70 |
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:67:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--e0e44-ation-blocks-short-password-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--e0e44-ation-blocks-short-password-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--e0e44-ation-blocks-short-password-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--e0e44-ation-blocks-short-password-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--e0e44-ation-blocks-short-password-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--e0e44-ation-blocks-short-password-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Registration › &quot;Back&quot; button on step 2 returns to step 1" classname="auth.spec.ts" time="16.751">
+<failure message="auth.spec.ts:76:5 &quot;Back&quot; button on step 2 returns to step 1" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:76:5 › Authentication flows › Registration › "Back" button on step 2 returns to step 1 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Full Name')
+
+
+      77 |       await page.goto('/register');
+      78 |
+    > 79 |       await page.getByLabel('Full Name').fill('E2E User');
+         |                                          ^
+      80 |       await page.getByLabel('Email').fill('back@test.com');
+      81 |       await page.getByLabel('Password').fill('Test@1234');
+      82 |       await page.getByRole('button', { name: 'Continue' }).click();
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:79:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--d8052-on-step-2-returns-to-step-1-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--d8052-on-step-2-returns-to-step-1-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--d8052-on-step-2-returns-to-step-1-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--d8052-on-step-2-returns-to-step-1-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--d8052-on-step-2-returns-to-step-1-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--d8052-on-step-2-returns-to-step-1-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Registration › authenticated user visiting /register is redirected to dashboard" classname="auth.spec.ts" time="16.705">
+<failure message="auth.spec.ts:93:5 authenticated user visiting /register is redirected to dashboard" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:93:5 › Authentication flows › Registration › authenticated user visiting /register is redirected to dashboard 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+       at helpers\auth.ts:38
+
+      36 |   // The Input component renders a <label> + <input> pair.
+      37 |   // getByLabel() matches the visible label text and focuses the input.
+    > 38 |   await page.getByLabel('Email').fill(email);
+         |                                  ^
+      39 |   await page.getByLabel('Password').fill(password);
+      40 |
+      41 |   // The Login button uses the text "Sign In"
+        at loginAs (C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\helpers\auth.ts:38:34)
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:94:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--131b5--is-redirected-to-dashboard-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--131b5--is-redirected-to-dashboard-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--131b5--is-redirected-to-dashboard-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--131b5--is-redirected-to-dashboard-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--131b5--is-redirected-to-dashboard-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--131b5--is-redirected-to-dashboard-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Login › valid credentials log user in and redirect to dashboard" classname="auth.spec.ts" time="16.69">
+<failure message="auth.spec.ts:104:5 valid credentials log user in and redirect to dashboard" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:104:5 › Authentication flows › Login › valid credentials log user in and redirect to dashboard 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+       at helpers\auth.ts:38
+
+      36 |   // The Input component renders a <label> + <input> pair.
+      37 |   // getByLabel() matches the visible label text and focuses the input.
+    > 38 |   await page.getByLabel('Email').fill(email);
+         |                                  ^
+      39 |   await page.getByLabel('Password').fill(password);
+      40 |
+      41 |   // The Login button uses the text "Sign In"
+        at loginAs (C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\helpers\auth.ts:38:34)
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:105:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--e11a8-n-and-redirect-to-dashboard-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--e11a8-n-and-redirect-to-dashboard-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--e11a8-n-and-redirect-to-dashboard-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--e11a8-n-and-redirect-to-dashboard-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--e11a8-n-and-redirect-to-dashboard-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--e11a8-n-and-redirect-to-dashboard-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Login › login form shows validation errors when fields are empty" classname="auth.spec.ts" time="1.18">
+</testcase>
+<testcase name="Authentication flows › Login › wrong password shows an error toast or stays on login page" classname="auth.spec.ts" time="16.402">
+<failure message="auth.spec.ts:122:5 wrong password shows an error toast or stays on login page" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:122:5 › Authentication flows › Login › wrong password shows an error toast or stays on login page 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+      123 |       await page.goto('/login');
+      124 |
+    > 125 |       await page.getByLabel('Email').fill(E2E_EMAIL);
+          |                                      ^
+      126 |       await page.getByLabel('Password').fill('WrongPassword99!');
+      127 |       await page.getByRole('button', { name: 'Sign In' }).click();
+      128 |
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:125:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--a8cc3-oast-or-stays-on-login-page-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--a8cc3-oast-or-stays-on-login-page-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--a8cc3-oast-or-stays-on-login-page-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--a8cc3-oast-or-stays-on-login-page-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--a8cc3-oast-or-stays-on-login-page-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--a8cc3-oast-or-stays-on-login-page-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Login › authenticated user visiting /login is redirected to dashboard" classname="auth.spec.ts" time="17.989">
+<failure message="auth.spec.ts:134:5 authenticated user visiting /login is redirected to dashboard" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:134:5 › Authentication flows › Login › authenticated user visiting /login is redirected to dashboard 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+       at helpers\auth.ts:38
+
+      36 |   // The Input component renders a <label> + <input> pair.
+      37 |   // getByLabel() matches the visible label text and focuses the input.
+    > 38 |   await page.getByLabel('Email').fill(email);
+         |                                  ^
+      39 |   await page.getByLabel('Password').fill(password);
+      40 |
+      41 |   // The Login button uses the text "Sign In"
+        at loginAs (C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\helpers\auth.ts:38:34)
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:135:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--914d5--is-redirected-to-dashboard-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--914d5--is-redirected-to-dashboard-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--914d5--is-redirected-to-dashboard-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--914d5--is-redirected-to-dashboard-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--914d5--is-redirected-to-dashboard-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--914d5--is-redirected-to-dashboard-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Login › &quot;Sign up&quot; link navigates to register page" classname="auth.spec.ts" time="1.365">
+</testcase>
+<testcase name="Authentication flows › Dashboard after login › displays the Dashboard heading and Take a Test button" classname="auth.spec.ts" time="18.247">
+<failure message="auth.spec.ts:151:5 displays the Dashboard heading and Take a Test button" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:151:5 › Authentication flows › Dashboard after login › displays the Dashboard heading and Take a Test button 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+       at helpers\auth.ts:38
+
+      36 |   // The Input component renders a <label> + <input> pair.
+      37 |   // getByLabel() matches the visible label text and focuses the input.
+    > 38 |   await page.getByLabel('Email').fill(email);
+         |                                  ^
+      39 |   await page.getByLabel('Password').fill(password);
+      40 |
+      41 |   // The Login button uses the text "Sign In"
+        at loginAs (C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\helpers\auth.ts:38:34)
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:152:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--a1776-ding-and-Take-a-Test-button-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--a1776-ding-and-Take-a-Test-button-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--a1776-ding-and-Take-a-Test-button-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--a1776-ding-and-Take-a-Test-button-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--a1776-ding-and-Take-a-Test-button-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--a1776-ding-and-Take-a-Test-button-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Dashboard after login › navbar renders all primary nav links" classname="auth.spec.ts" time="18.287">
+<failure message="auth.spec.ts:158:5 navbar renders all primary nav links" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:158:5 › Authentication flows › Dashboard after login › navbar renders all primary nav links 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+       at helpers\auth.ts:38
+
+      36 |   // The Input component renders a <label> + <input> pair.
+      37 |   // getByLabel() matches the visible label text and focuses the input.
+    > 38 |   await page.getByLabel('Email').fill(email);
+         |                                  ^
+      39 |   await page.getByLabel('Password').fill(password);
+      40 |
+      41 |   // The Login button uses the text "Sign In"
+        at loginAs (C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\helpers\auth.ts:38:34)
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:159:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--3920b-nders-all-primary-nav-links-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--3920b-nders-all-primary-nav-links-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--3920b-nders-all-primary-nav-links-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--3920b-nders-all-primary-nav-links-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--3920b-nders-all-primary-nav-links-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--3920b-nders-all-primary-nav-links-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Logout › logout button signs out the user and redirects away from protected routes" classname="auth.spec.ts" time="18.387">
+<failure message="auth.spec.ts:172:5 logout button signs out the user and redirects away from protected routes" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:172:5 › Authentication flows › Logout › logout button signs out the user and redirects away from protected routes 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+       at helpers\auth.ts:38
+
+      36 |   // The Input component renders a <label> + <input> pair.
+      37 |   // getByLabel() matches the visible label text and focuses the input.
+    > 38 |   await page.getByLabel('Email').fill(email);
+         |                                  ^
+      39 |   await page.getByLabel('Password').fill(password);
+      40 |
+      41 |   // The Login button uses the text "Sign In"
+        at loginAs (C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\helpers\auth.ts:38:34)
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:175:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--523da--away-from-protected-routes-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--523da--away-from-protected-routes-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--523da--away-from-protected-routes-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--523da--away-from-protected-routes-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--523da--away-from-protected-routes-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--523da--away-from-protected-routes-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication flows › Logout › after logout the login page is accessible" classname="auth.spec.ts" time="19.099">
+<failure message="auth.spec.ts:184:5 after logout the login page is accessible" type="FAILURE">
+<![CDATA[  [chromium] › auth.spec.ts:184:5 › Authentication flows › Logout › after logout the login page is accessible 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Email')
+
+
+       at helpers\auth.ts:38
+
+      36 |   // The Input component renders a <label> + <input> pair.
+      37 |   // getByLabel() matches the visible label text and focuses the input.
+    > 38 |   await page.getByLabel('Email').fill(email);
+         |                                  ^
+      39 |   await page.getByLabel('Password').fill(password);
+      40 |
+      41 |   // The Login button uses the text "Sign In"
+        at loginAs (C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\helpers\auth.ts:38:34)
+        at C:\Users\ASUS\Desktop\Primathon work\Testy checker\client\e2e\auth.spec.ts:185:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--442e9-he-login-page-is-accessible-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\playwright-results\auth-Authentication-flows--442e9-he-login-page-is-accessible-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\playwright-results\auth-Authentication-flows--442e9-he-login-page-is-accessible-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--442e9-he-login-page-is-accessible-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--442e9-he-login-page-is-accessible-chromium\video.webm]]
+
+[[ATTACHMENT|..\playwright-results\auth-Authentication-flows--442e9-he-login-page-is-accessible-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="auth.spec.ts" timestamp="2026-03-12T12:43:57.396Z" hostname="firefox" tests="14" failures="14" skipped="0" time="0.117" errors="0">
+<testcase name="Authentication flows › Registration › new user can complete two-step registration and reach dashboard" classname="auth.spec.ts" time="0.009">
+<failure message="auth.spec.ts:17:5 new user can complete two-step registration and reach dashboard" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:17:5 › Authentication flows › Registration › new user can complete two-step registration and reach dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › step-1 validation blocks empty submission" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:49:5 step-1 validation blocks empty submission" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:49:5 › Authentication flows › Registration › step-1 validation blocks empty submission 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › step-1 validation blocks short password" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:64:5 step-1 validation blocks short password" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:64:5 › Authentication flows › Registration › step-1 validation blocks short password 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › &quot;Back&quot; button on step 2 returns to step 1" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:76:5 &quot;Back&quot; button on step 2 returns to step 1" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:76:5 › Authentication flows › Registration › "Back" button on step 2 returns to step 1 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › authenticated user visiting /register is redirected to dashboard" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:93:5 authenticated user visiting /register is redirected to dashboard" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:93:5 › Authentication flows › Registration › authenticated user visiting /register is redirected to dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › valid credentials log user in and redirect to dashboard" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:104:5 valid credentials log user in and redirect to dashboard" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:104:5 › Authentication flows › Login › valid credentials log user in and redirect to dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › login form shows validation errors when fields are empty" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:112:5 login form shows validation errors when fields are empty" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:112:5 › Authentication flows › Login › login form shows validation errors when fields are empty 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › wrong password shows an error toast or stays on login page" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:122:5 wrong password shows an error toast or stays on login page" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:122:5 › Authentication flows › Login › wrong password shows an error toast or stays on login page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › authenticated user visiting /login is redirected to dashboard" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:134:5 authenticated user visiting /login is redirected to dashboard" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:134:5 › Authentication flows › Login › authenticated user visiting /login is redirected to dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › &quot;Sign up&quot; link navigates to register page" classname="auth.spec.ts" time="0.011">
+<failure message="auth.spec.ts:140:5 &quot;Sign up&quot; link navigates to register page" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:140:5 › Authentication flows › Login › "Sign up" link navigates to register page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Dashboard after login › displays the Dashboard heading and Take a Test button" classname="auth.spec.ts" time="0.015">
+<failure message="auth.spec.ts:151:5 displays the Dashboard heading and Take a Test button" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:151:5 › Authentication flows › Dashboard after login › displays the Dashboard heading and Take a Test button 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Dashboard after login › navbar renders all primary nav links" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:158:5 navbar renders all primary nav links" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:158:5 › Authentication flows › Dashboard after login › navbar renders all primary nav links 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Logout › logout button signs out the user and redirects away from protected routes" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:172:5 logout button signs out the user and redirects away from protected routes" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:172:5 › Authentication flows › Logout › logout button signs out the user and redirects away from protected routes 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Logout › after logout the login page is accessible" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:184:5 after logout the login page is accessible" type="FAILURE">
+<![CDATA[  [firefox] › auth.spec.ts:184:5 › Authentication flows › Logout › after logout the login page is accessible 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\firefox-1509\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="auth.spec.ts" timestamp="2026-03-12T12:43:57.396Z" hostname="webkit" tests="14" failures="14" skipped="0" time="0.111" errors="0">
+<testcase name="Authentication flows › Registration › new user can complete two-step registration and reach dashboard" classname="auth.spec.ts" time="0.009">
+<failure message="auth.spec.ts:17:5 new user can complete two-step registration and reach dashboard" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:17:5 › Authentication flows › Registration › new user can complete two-step registration and reach dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › step-1 validation blocks empty submission" classname="auth.spec.ts" time="0.009">
+<failure message="auth.spec.ts:49:5 step-1 validation blocks empty submission" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:49:5 › Authentication flows › Registration › step-1 validation blocks empty submission 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › step-1 validation blocks short password" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:64:5 step-1 validation blocks short password" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:64:5 › Authentication flows › Registration › step-1 validation blocks short password 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › &quot;Back&quot; button on step 2 returns to step 1" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:76:5 &quot;Back&quot; button on step 2 returns to step 1" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:76:5 › Authentication flows › Registration › "Back" button on step 2 returns to step 1 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Registration › authenticated user visiting /register is redirected to dashboard" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:93:5 authenticated user visiting /register is redirected to dashboard" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:93:5 › Authentication flows › Registration › authenticated user visiting /register is redirected to dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › valid credentials log user in and redirect to dashboard" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:104:5 valid credentials log user in and redirect to dashboard" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:104:5 › Authentication flows › Login › valid credentials log user in and redirect to dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › login form shows validation errors when fields are empty" classname="auth.spec.ts" time="0.006">
+<failure message="auth.spec.ts:112:5 login form shows validation errors when fields are empty" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:112:5 › Authentication flows › Login › login form shows validation errors when fields are empty 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › wrong password shows an error toast or stays on login page" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:122:5 wrong password shows an error toast or stays on login page" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:122:5 › Authentication flows › Login › wrong password shows an error toast or stays on login page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › authenticated user visiting /login is redirected to dashboard" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:134:5 authenticated user visiting /login is redirected to dashboard" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:134:5 › Authentication flows › Login › authenticated user visiting /login is redirected to dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Login › &quot;Sign up&quot; link navigates to register page" classname="auth.spec.ts" time="0.006">
+<failure message="auth.spec.ts:140:5 &quot;Sign up&quot; link navigates to register page" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:140:5 › Authentication flows › Login › "Sign up" link navigates to register page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Dashboard after login › displays the Dashboard heading and Take a Test button" classname="auth.spec.ts" time="0.008">
+<failure message="auth.spec.ts:151:5 displays the Dashboard heading and Take a Test button" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:151:5 › Authentication flows › Dashboard after login › displays the Dashboard heading and Take a Test button 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Dashboard after login › navbar renders all primary nav links" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:158:5 navbar renders all primary nav links" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:158:5 › Authentication flows › Dashboard after login › navbar renders all primary nav links 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Logout › logout button signs out the user and redirects away from protected routes" classname="auth.spec.ts" time="0.007">
+<failure message="auth.spec.ts:172:5 logout button signs out the user and redirects away from protected routes" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:172:5 › Authentication flows › Logout › logout button signs out the user and redirects away from protected routes 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication flows › Logout › after logout the login page is accessible" classname="auth.spec.ts" time="0.015">
+<failure message="auth.spec.ts:184:5 after logout the login page is accessible" type="FAILURE">
+<![CDATA[  [webkit] › auth.spec.ts:184:5 › Authentication flows › Logout › after logout the login page is accessible 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\ASUS\AppData\Local\ms-playwright\webkit-2248\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
